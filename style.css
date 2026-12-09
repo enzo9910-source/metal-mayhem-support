@@ -1,0 +1,5 @@
+body{margin:0;background:#0d0607;color:#e9dcd2;font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:760px;margin:auto;padding:32px 20px 60px}
+header{text-align:center}header img{width:140px}
+h1{color:#d11a1a;letter-spacing:2px;margin:.3em 0}h2{color:#e2433a;border-bottom:1px solid #4a1414;padding-bottom:4px;margin-top:2em}
+a{color:#ff5a4a}.lang{text-align:center;margin:10px 0 0}footer{margin-top:50px;text-align:center;color:#8a7a74;font-size:14px}
